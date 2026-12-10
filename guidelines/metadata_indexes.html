@@ -339,6 +339,11 @@
               &lt;author&gt;
                 &lt;ptr target="meta-person:gnd-117135321"/&gt;
               &lt;/author&gt;
+              oder
+              &lt;author&gt;
+                &lt;persName ana="hc:AlternativeAppellation"&gt;M. von Wilamowitz-Moellendorff&lt;/persName&gt;
+                &lt;ptr target="meta-person:gnd-117135321"/&gt;
+              &lt;/author&gt;
               ...
               &lt;respStmt ref="http://id.loc.gov/vocabulary/relators/rcp"&gt;
                 &lt;resp xml:lang="de"&gt;Adressierung an&lt;/resp&gt;
@@ -348,6 +353,9 @@
             </code></pre></div>
                
                <p>
+                 Dabei können auch alternative Namensansetzungen verwendet werden, die dann zusätzlich zur Namensansetzung im Register für diese Expression übernommen werden.
+               </p>
+               <p>
                  Auflösung der Referenz im Rahmen der Verarbeitungspipeline zur Erzeugung der TEI-Zielcodierungen (Leseansicht, Quellenansicht oder synoptische Ansicht). Dabei werden nur die an dieser Stelle notwendigen bzw. erlaubten Tags/Informationen übernommen:
                </p>
                
@@ -356,8 +364,14 @@
                 &lt;persName&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
                 &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
               &lt;/author&gt;
+              bzw.
+              &lt;author source="meta-person:gnd-117135321"&gt;
+                &lt;persName ana="hc:AlternativeAppellation"&gt;M. von Wilamowitz-Moellendorff&lt;/persName&gt;
+                &lt;persName&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
+                &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
+              &lt;/author&gt;
               ...
-              &lt;respStmt ref="http://id.loc.gov/vocabulary/relators/rcp"&gt;
+              &lt;respStmt ref="http://id.loc.gov/vocabulary/relators/rcp" source="meta-person:gnd-1132358213"&gt;
                 &lt;resp xml:lang="de"&gt;Adressierung an&lt;/resp&gt;
                 &lt;resp xml:lang="en"&gt;designation as addressee&lt;/resp&gt;
                 &lt;persName&gt;Charlotte von Calbo&lt;/persName&gt;
@@ -458,7 +472,7 @@
             </div>
          </div>         
       <br><br><hr><div class="endnotes"><h3>Anmerkungen</h3><div class="endnote" id="note_1"><a class="endnote_number" href="#note_reference_1">1</a>»If a text is revised or modified, the resulting F2 Expression is considered to be a new F2 Expression« (<a class="tocref" href="https://www.html">FRBRoo F2</a>)</div></div></main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
-                        Letzte Aktualisierung: 27.11.2026
+                        Letzte Aktualisierung: 10.12.2026
                         ·
                         <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
                         ·
