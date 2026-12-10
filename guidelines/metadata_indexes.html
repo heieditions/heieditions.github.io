@@ -339,7 +339,9 @@
               &lt;author&gt;
                 &lt;ptr target="meta-person:gnd-117135321"/&gt;
               &lt;/author&gt;
+ 
               oder
+ 
               &lt;author&gt;
                 &lt;persName ana="hc:AlternativeAppellation"&gt;M. von Wilamowitz-Moellendorff&lt;/persName&gt;
                 &lt;ptr target="meta-person:gnd-117135321"/&gt;
@@ -364,7 +366,9 @@
                 &lt;persName&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
                 &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
               &lt;/author&gt;
+
               bzw.
+
               &lt;author source="meta-person:gnd-117135321"&gt;
                 &lt;persName ana="hc:AlternativeAppellation"&gt;M. von Wilamowitz-Moellendorff&lt;/persName&gt;
                 &lt;persName&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
@@ -398,6 +402,7 @@
                <p>
                  Im Rahmen der automatischen Erstellung der TEI-Zielcodierungen werden nicht nur Informationen aus dem Werkindex sondern auch aus dem innerhalb von <span class="gi">&lt;witness&gt;</span> referenzierten Quellenindex ergänzt. Auch hier werden nur die an dieser Stelle notwendigen bzw. erlaubten Tags übernommen. Beispiele für Einträge im Werk- und Quellenindex finden sich oben. Die Verknüpfung zum Quellenindex über <span class="att">@source</span> ist dabei identisch. Die Verknüpfung zum Werkindex erfolgt jedoch für die Leseansicht direkt an <span class="gi">&lt;TEI&gt;</span>, während sie bei der Quellenansicht am Beginn des jeweiligen Textes erfolgt, der dort durch ein <span class="gi">&lt;milestone&gt;</span> gekennzeichnet ist. Dies ist darin begründet, dass für die Leseansicht zu jedem Werk genau eine TEI-Datei erzeugt wird, während sich die TEI-Datei der Quellenansicht an der Quelle/der Handschrift orientiert und viele Werke enthalten kann.
                </p>
+               <p>Umsetzung der Verknüpfungen in einer Leseansicht-Codierung:</p>
                
                  <div class="egxml" data-example-id="witness_resolved_in_transcription_semantic"><pre class="language-xml"><code>
               &lt;TEI source="meta-work:B429_He3"&gt;
@@ -430,6 +435,7 @@
               &lt;/TEI&gt;
             </code></pre></div>
                
+               <p>Umsetzung der Verknüpfungen in einer Quellenansicht-Codierung:</p>
                
                  <div class="egxml" data-example-id="witness_resolved_in_transcription_sourcedoc"><pre class="language-xml"><code>
               &lt;TEI&gt;
