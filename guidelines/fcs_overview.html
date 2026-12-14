@@ -8,18 +8,21 @@
             <div id="FCS-INTRO">
                <h2>Kurzvorstellung</h2>
                <div class="wip-banner"><span class="wip-banner__icon">🔧</span><span>Dieser Abschnitt ist aktuell in Bearbeitung.</span></div>
-               <p>Diese Schnittstelle basiert auf der <span class="outlinkprefix">↪ </span><a class="outlink" href="https://www.clarin.eu/content/federated-content-search-clarin-fcs-technical-details" target="_blank">›CLARIN Federated Content Search (FCS)‹</a>-Spezifikation
-                  und dient dazu, die Suche in digitalen Textsammlungen zu erleichtern.</p>
-   
-               <p>Um die Schnittstelle kennenzulernen und erste Abfragen zu testen, finden Sie weiter unten
-                  auf dieser Seite ein <a class="tocref" href=".html">Tutorial</a> mit Beispielen und
-                  möglichen Anwendungsfällen. Die <span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/docs" target="_blank">Dokumentation</a> erläutert die verfügbaren Methoden und zulässigen
-                  Parameterkombinationen und -werte genauer. Auch der direkte Zugriff über den Einstiegspunkt der API ist möglich: <span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions" target="_blank">https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions</a>
+               <p>Diese Schnittstelle basiert auf der <span class="outlinkprefix">↪ </span><a class="outlink" href="https://www.clarin.eu/content/federated-content-search-clarin-fcs-technical-details" target="_blank">›CLARIN Federated Content Search
+                  (FCS)‹</a>-Spezifikation und dient dazu, die Suche in digitalen
+                  Textsammlungen zu erleichtern.</p>
+
+               <p>Um die Schnittstelle kennenzulernen und erste Abfragen zu testen, finden Sie
+                  weiter unten auf dieser Seite ein Tutorial mit Beispielen und möglichen
+                  Anwendungsfällen. Die <span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/docs" target="_blank">Dokumentation</a>
+                  erläutert die verfügbaren Methoden und zulässigen Parameterkombinationen und
+                  -werte genauer. Auch der direkte Zugriff über den Einstiegspunkt der API ist
+                  möglich: <span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions" target="_blank">https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions</a>
                </p>
-   
-               <p> Aktuell befindet sich sowohl diese Seite als auch der Dienst selbst noch im Aufbau.
-                  Mit Fragen, Hinweisen und anderen Anliegen bezüglich der FCS-Schnittstelle können Sie
-                  sich gerne wenden an: <span class="outlinkprefix">↪ </span><a class="outlink" href="mailto:katharina.brueckmann@ub.uni-heidelberg.de" target="_blank">Katharina
+
+               <p> Aktuell befindet sich sowohl diese Seite als auch der Dienst selbst noch im
+                  Aufbau. Mit Fragen, Hinweisen und anderen Anliegen bezüglich der FCS-Schnittstelle
+                  können Sie sich gerne wenden an: <span class="outlinkprefix">↪ </span><a class="outlink" href="mailto:katharina.brueckmann@ub.uni-heidelberg.de" target="_blank">Katharina
                      Brückmann</a>, Universitätsbibliothek Heidelberg. </p>
             </div>
             <div id="FCS-TUTORIAL">
@@ -32,22 +35,26 @@
                   <h3>1. Den Dienst kennenlernen (<span class="code">explain</span>)</h3>
                   <p>Die Operation <span class="code">explain</span> beschreibt den Dienst und das durchsuchbare
                      Korpus. Mit dem Parameter <span class="code">x-fcs-endpoint-description=true</span> werden
-                     zusätzlich die unterstützten Funktionen sowie verfügbare Toplevel-Ressourcen ausgegeben:</p>
+                     zusätzlich die unterstützten Funktionen sowie verfügbare Toplevel-Ressourcen
+                     ausgegeben:</p>
                   <p><span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=explain&amp;version=2.0&amp;x-fcs-endpoint-description=true" target="_blank">https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=explain&amp;version=2.0&amp;x-fcs-endpoint-description=true</a></p>
-                  <p>Die Ressourcen werden im Element <span class="gi">&lt;Resources&gt;</span> aufgelistet, wobei jede im Attribut
-                        <span class="att">@pid</span> einen persistenten Identifikator nennt. Dieser kann später genutzt werden, um die Suche auf diese konkrete Ressource einzuschränken.</p>
+                  <p>Die Ressourcen werden im Element <span class="gi">&lt;Resources&gt;</span> aufgelistet, wobei jede im
+                     Attribut <span class="att">@pid</span> einen persistenten Identifikator nennt. Dieser kann
+                     später genutzt werden, um die Suche auf diese konkrete Ressource
+                     einzuschränken.</p>
                </div>
 
                <div id="FCS-SEARCHRETRIEVE">
                   <h3>2. Eine erste Suche (<span class="code">searchRetrieve</span>)</h3>
-                  <p>Die Suche wird mittels der Operation <span class="code">searchRetrieve</span> und
-                     einem Suchbegriff im Parameter <span class="code">query</span> umgesetzt:</p>
+                  <p>Die Suche wird mittels der Operation <span class="code">searchRetrieve</span> und einem
+                     Suchbegriff im Parameter <span class="code">query</span> umgesetzt:</p>
                   <p><span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=searchRetrieve&amp;version=2.0&amp;query=heidelberg" target="_blank">https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=searchRetrieve&amp;version=2.0&amp;query=heidelberg</a></p>
                </div>
                <div id="FCS-CQL">
                   <h3>3. Komplexere Suchanfragen formulieren</h3>
-                  <p>Suchanfragen nutzen die ›Contextual Query Language (CQL)‹. Unterstützt
-                     wird die einfache Volltextsuche (›Basic Search‹):</p>
+                  <p>Suchanfragen nutzen die ›Contextual Query Language (CQL)‹.
+                     Unterstützt wird die einfache Volltextsuche (›Basic
+                     Search‹):</p>
                   <div style="overflow-x:auto;"><table>
                      <tr>
                         <th>Suche nach</th>
@@ -80,42 +87,47 @@
                   </table></div>
                   <p>Dabei ist Folgendes zu beachten:</p>
                   <ul>
-                     <li>Mehrere Wörter müssen durch einen Operator verbunden oder in Anführungszeichen
-                        gesetzt werden. Die Eingabe <span class="code">heidelberg mannheim</span> führt zu einem Fehler.</li>
-                     <li>Operatoren werden von links nach rechts ausgewertet; <span class="code">AND</span> hat keinen
-                        Vorrang vor <span class="code">OR</span>. Setzen Sie im Zweifelsfall Klammern.</li>
+                     <li>Mehrere Wörter müssen durch einen Operator verbunden oder in
+                        Anführungszeichen gesetzt werden. Die Eingabe <span class="code">heidelberg
+                           mannheim</span> führt zu einem Fehler.</li>
+                     <li>Operatoren werden von links nach rechts ausgewertet; <span class="code">AND</span> hat
+                        keinen Vorrang vor <span class="code">OR</span>. Setzen Sie im Zweifelsfall
+                        Klammern.</li>
                      <li>Platzhalter wie <span class="code">*</span> können nicht allein stehen.</li>
                      <li>Groß- und Kleinschreibung wird nicht unterschieden.</li>
                      <li>Umlaute werden wie die entsprechenden Grundbuchstaben behandelt:
-                        <span class="code">bär</span> findet auch bar.</li>
-                     <li>Nicht unterstützt werden <span class="code">PROX</span>, <span class="code">sortby</span>, die Suche in
-                        bestimmten Feldern (z.&nbsp;B. <span class="code">title=heidelberg</span>) und die erweiterte Suche
-                        mit FCS-QL.</li>
+                           <span class="code">bär</span> findet auch bar.</li>
+                     <li>Nicht unterstützt werden <span class="code">PROX</span>, <span class="code">sortby</span>, die
+                        Suche in bestimmten Feldern (z.&nbsp;B. <span class="code">title=heidelberg</span>) und
+                        die erweiterte Suche mit FCS-QL.</li>
                   </ul>
                   <p>Sonderzeichen müssen in URLs kodiert werden. Browser erledigen das meist
-                     selbst; in eigenen Programmen sollte dafür eine Bibliotheksfunktion genutzt werden. Ein
-                     Leerzeichen wird z.&nbsp;B. zu <span class="code">%20</span>, ein Anführungszeichen zu
-                     <span class="code">%22</span>.</p>
+                     selbst; in eigenen Programmen sollte dafür eine Bibliotheksfunktion genutzt
+                     werden. Ein Leerzeichen wird z.&nbsp;B. zu <span class="code">%20</span>, ein
+                     Anführungszeichen zu <span class="code">%22</span>.</p>
                </div>
                <div id="FCS-EXAMPLES">
                   <div id="FCS-EXAMPLES-CONTEXT">
                      <h4>Nur in bestimmten Dokument(sammlung)en suchen</h4>
-                     <p>Mit <span class="code">x-fcs-context</span> wird die Suche auf einzelne Dokumente oder Dokument-Sammlungen eingeschränkt.
-                        Angegeben wird die DOI oder URL, wie sie in <span class="code">pid</span> bzw.
-                        <span class="code">ref</span> eines Treffers steht. Mehrere Angaben werden durch Kommata
-                        getrennt. In diesem Beispiel werden alle Leseansichten der Edition Iwein nach „Iwein“ durchsucht:</p>
+                     <p>Mit <span class="code">x-fcs-context</span> wird die Suche auf einzelne Dokumente oder
+                        Dokument-Sammlungen eingeschränkt. Angegeben wird die DOI oder URL, wie sie
+                        in <span class="code">pid</span> bzw. <span class="code">ref</span> eines Treffers steht. Mehrere
+                        Angaben werden durch Kommata getrennt. In diesem Beispiel werden alle
+                        Leseansichten der Edition Iwein nach „Iwein“ durchsucht:</p>
                      <p><span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=searchRetrieve&amp;version=2.0&amp;query=iwein&amp;x-fcs-context=https://doi.org/10.11588/edition.iwd" target="_blank">…?operation=searchRetrieve&amp;version=2.0&amp;query=iwein&amp;x-fcs-context=https://doi.org/10.11588/edition.iwd"</a></p>
                   </div>
                   <div id="FCS-EXAMPLES-VARIANTS">
                      <h4>Schreibvarianten gesammelt suchen</h4>
-                     <p>Gerade ältere Texte kennen oft mehrere Schreibweisen eines Wortes. Diese lassen sich
-                        mit <span class="code">OR</span> zusammenfassen, etwa <span class="code">jahr OR jar</span>:</p>
+                     <p>Gerade ältere Texte kennen oft mehrere Schreibweisen eines Wortes. Diese
+                        lassen sich mit <span class="code">OR</span> zusammenfassen, etwa <span class="code">jahr OR
+                           jar</span>:</p>
                      <p><span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=searchRetrieve&amp;version=2.0&amp;query=jahr%20OR%20jar" target="_blank">…?operation=searchRetrieve&amp;version=2.0&amp;query=jahr%20OR%20jar</a></p>
                   </div>
                   <div id="FCS-EXAMPLES-PAGING">
                      <h4>Durch größere Treffermengen blättern</h4>
-                     <p><span class="code">maximumRecords</span> legt fest, wie viele Treffer eine Antwort enthält. <span class="code">startRecord</span> gibt an, mit welchem Treffer
-                        die Antwort beginnt. Die Treffer 21 bis 40 lassen sich folglich so abrufen:</p>
+                     <p><span class="code">maximumRecords</span> legt fest, wie viele Treffer eine Antwort
+                        enthält. <span class="code">startRecord</span> gibt an, mit welchem Treffer die Antwort
+                        beginnt. Die Treffer 21 bis 40 lassen sich folglich so abrufen:</p>
                      <p><span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/fcs/ubhd-editions?operation=searchRetrieve&amp;version=2.0&amp;query=heidelberg&amp;startRecord=21&amp;maximumRecords=20" target="_blank">…?operation=searchRetrieve&amp;version=2.0&amp;query=heidelberg&amp;startRecord=21&amp;maximumRecords=20</a></p>
                   </div>
                </div>
