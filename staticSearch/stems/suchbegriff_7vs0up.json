@@ -1,0 +1,1 @@
+{"stem":"suchbegriff","instances":[{"docUri":"guidelines\/fcs_overview.html","score":1,"contexts":[{"form":"Suchbegriff","weight":"1","pos":155,"context":"…Die Suche wird mittels der Operation searchRetrieve und einem <mark>Suchbegriff<\/mark> im Parameter query umgesetzt:","fid":"FCS-SEARCHRETRIEVE"}]}]}

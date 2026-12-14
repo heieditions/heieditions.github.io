@@ -1,0 +1,1 @@
+{"stem":"durchsuchbar","instances":[{"docUri":"guidelines\/fcs_overview.html","score":1,"contexts":[{"form":"durchsuchbare","weight":"1","pos":105,"context":"Die Operation explain beschreibt den Dienst und das <mark>durchsuchbare<\/mark> Korpus. Mit dem Parameter x-fcs-endpoint…","fid":"FCS-EXPLAIN"}]}]}
