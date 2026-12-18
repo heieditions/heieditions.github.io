@@ -361,29 +361,29 @@
                </p>
                
                  <div class="egxml" data-example-id="author_resolved_in_transcription"><pre class="language-xml"><code>
-              &lt;author source="meta-person:gnd-117135321"&gt;
-                &lt;persName ana="hc:PreferredAppellation"&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
-                &lt;persName ana="hc:AlternativeAppellation"&gt;Wilamowitz-Moellendorff, Marie von geb. Mommmsen&lt;/persName&gt;
-                &lt;persName ana="hc:AlternativeAppellation"&gt;Mariechen&lt;/persName&gt;
+              &lt;author&gt;
+                &lt;persName ana="hc:PreferredAppellation" source="meta-person:gnd-117135321"&gt;Marie von Wilamowitz-Moellendorff, geb. Mommsen&lt;/persName&gt;
+                &lt;persName ana="hc:AlternativeAppellation" source="meta-person:gnd-117135321"&gt;Wilamowitz-Moellendorff, Marie von geb. Mommmsen&lt;/persName&gt;
+                &lt;persName ana="hc:AlternativeAppellation" source="meta-person:gnd-117135321"&gt;Mariechen&lt;/persName&gt;
                 &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
               &lt;/author&gt;
 
               bzw.
 
-              &lt;author source="meta-person:gnd-117135321"&gt;
+              &lt;author&gt;
                 &lt;persName ana="hc:PreferredAppellation"&gt;M. von Wilamowitz-Moellendorff&lt;/persName&gt;
-                &lt;persName ana="hc:AlternativeAppellation"&gt;Wilamowitz-Moellendorff, Marie von geb. Mommmsen&lt;/persName&gt;
-                &lt;persName ana="hc:AlternativeAppellation"&gt;Mariechen&lt;/persName&gt;
-                &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
+                &lt;persName ana="hc:AlternativeAppellation" source="meta-person:gnd-117135321"&gt;Wilamowitz-Moellendorff, Marie von geb. Mommmsen&lt;/persName&gt;
+                &lt;persName ana="hc:AlternativeAppellation" source="meta-person:gnd-117135321"&gt;Mariechen&lt;/persName&gt;
+                &lt;idno ana="hc:GNDURI" source="meta-person:gnd-117135321"&gt;https://d-nb.info/gnd/117135321&lt;/idno&gt;
               &lt;/author&gt;
 
               ...
 
-              &lt;respStmt ref="http://id.loc.gov/vocabulary/relators/rcp" source="meta-person:gnd-1132358213"&gt;
+              &lt;respStmt ref="http://id.loc.gov/vocabulary/relators/rcp"&gt;
                 &lt;resp xml:lang="de"&gt;Adressierung an&lt;/resp&gt;
                 &lt;resp xml:lang="en"&gt;designation as addressee&lt;/resp&gt;
-                &lt;persName&gt;Charlotte von Calbo&lt;/persName&gt;
-                &lt;idno ana="hc:GNDURI"&gt;https://d-nb.info/gnd/1132358213&lt;/idno&gt;
+                &lt;persName source="meta-person:gnd-1132358213"&gt;Charlotte von Calbo&lt;/persName&gt;
+                &lt;idno ana="hc:GNDURI" source="meta-person:gnd-1132358213"&gt;https://d-nb.info/gnd/1132358213&lt;/idno&gt;
               &lt;/respStmt&gt;
             </code></pre></div>
                
