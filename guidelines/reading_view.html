@@ -10,16 +10,32 @@
             ›Leseansicht‹, die sog. ›<a class="tocref" href="source_view.html">Quellenansicht</a>‹ und die sog. ›<a class="tocref" href="synoptic_view.html">synoptische Ansicht</a>‹.</p>
         <div id="READING-VIEW-SHORT">
           <h2>Kurzbeschreibung der Leseansicht</h2>
+          <p>Die Leseansicht beruht auf der semantisch-logischen Struktur eines Textes. Sie bietet
+            den edierten Text in einer Reihenfolge dar, die seinem inhaltlichen Zusammenhang
+            entspricht. Maßgeblich sind folglich Sinneinheiten wie Kapitel, Absätze, Strophen oder
+            Verse, nicht deren Verteilung auf Seiten, Spalten oder Zeilen des Textträgers. Wo die
+            visuelle Abfolge in der Quelle von der sinngemäßen Lesefolge abweicht, etwa bei
+            Zeilenüberläufen oder Marginalien, die den Haupttext fortsetzen, folgt diese Ansicht der
+            Lesereihenfolge. Damit dient sie vor allem der Lektüre und inhaltlichen Erschließung des
+            Textes.</p>
+
           <p>Die Leseansicht wird im Wesentlichen aus der üblichen semantisch-logischen
             TEI-Kodierung generiert, die in der Regel auch der Arbeitskodierung der Editionsprojekte
             entspricht. Das oberste Containerelement für alle eigentlichen Inhalte ist
-            <span class="gi">&lt;text&gt;</span>. </p>
+            <span class="gi">&lt;text&gt;</span>. Sie setzt keine Angaben über einen physischen Träger voraus und steht
+            damit auch für Expressionen ohne (physische) Vorlage zur Verfügung (<span class="loddocborder">› </span><a class="loddoc" href="../concepts/expressionwithoutexemplar.html" target="_blank">hc:ExpressionWithoutExemplar</a><span class="loddocborder"> ‹</span>). Liegen solche Angaben vor, kann sie
+            parallel zur Quellenansicht angeboten werden, die sich an der physisch-visuellen
+            Struktur des Textträgers orientiert.</p>
+          
+          <p>Über die <a class="tocref" href="visualization_options.html">Visualisierungsoptionen</a> lässt sich – je nach Auszeichnungstiefe und
+            Konfiguration der Edition – u. a. die Anzeige von editorischen Eingriffen,
+            Normalisierungen, Abkürzungen und Anmerkungen steuern. </p>
         </div>
         <div id="VISUALIZATION-TEIHEADER">
           <h2>Visualisierung der Metadaten im <span class="gi">&lt;teiHeader&gt;</span></h2>
           <p>In der Leseansicht von ›heiEDITIONS‹ werden die im
               <span class="gi">&lt;teiHeader&gt;</span> verzeichneten Metadaten im Impressum-Reiter des
-              ›heiVIEWER‹ angezeigt. </p>
+            ›heiVIEWER‹ angezeigt. Ein Beispiel ist das <span class="outlinkprefix">↪ </span><a class="outlink" href="https://digi.ub.uni-heidelberg.de/iwd/edition/uc-b#info" target="_blank">Impressum der Leseansicht von Iwein B</a>.</p>
           <p>Die in den nachfolgenden Abschnitten jeweils angegebenen XML-Pfade beziehen sich (wenn
             nicht anders vermerkt) auf den <span class="gi">&lt;teiHeader&gt;</span> der TEI-Datei, deren <span class="gi">&lt;text&gt;</span>
             gerade visualisiert wird. </p>
