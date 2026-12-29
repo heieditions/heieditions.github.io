@@ -1,0 +1,1 @@
+{"stem":"fail","instances":[{"docUri":"guidelines\/git_introduction.html","score":1,"contexts":[{"form":"failed","weight":"1","pos":378,"context":"…: Authentification failedUnter Umständen erhalten Sie die Fehlermeldung Authentification <mark>failed<\/mark>. Diese Meldung bedeutet meistens, dass Benutzername oder…","fid":"GIT-CLONING-HTTPS-ACCESS-PROBLEMS"}]}]}

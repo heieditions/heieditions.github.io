@@ -1,0 +1,1 @@
+{"stem":"melden","instances":[{"docUri":"guidelines\/git_introduction.html","score":1,"contexts":[{"form":"melden","weight":"1","pos":59,"context":"Um ein Personal Access Token zu erstellen, <mark>melden<\/mark> Sie sich zunächst mit Ihrem Benutzerkonto in GitLab an.…","fid":"GIT-CLONING-HTTPS-TOKENS"}]}]}

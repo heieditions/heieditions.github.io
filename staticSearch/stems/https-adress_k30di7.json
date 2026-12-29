@@ -1,0 +1,1 @@
+{"stem":"https-adress","instances":[{"docUri":"guidelines\/git_introduction.html","score":1,"contexts":[{"form":"HTTPS-Adresse","weight":"1","pos":268,"context":"…aus. Fügen Sie in das Feld Repository URL die <mark>HTTPS-Adresse<\/mark> aus GitLab ein. Bei Local path wählen Sie aus,…","fid":"GIT-CLONING-HTTPS-DESKTOP"}]}]}

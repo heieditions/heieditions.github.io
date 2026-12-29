@@ -1,0 +1,1 @@
+{"stem":"benutzerkonto","instances":[{"docUri":"guidelines\/git_introduction.html","score":1,"contexts":[{"form":"Benutzerkonto","weight":"1","pos":60,"context":"…zu erstellen, melden Sie sich zunächst mit Ihrem <mark>Benutzerkonto<\/mark> in GitLab an.","fid":"GIT-CLONING-HTTPS-TOKENS"}]}]}
