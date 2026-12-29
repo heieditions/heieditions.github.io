@@ -1,0 +1,118 @@
+<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta charset="UTF-8"><title>heiEDITIONS Dokumentation | Anleitung: GitLab-Repository mit GitHub Desktop über HTTPS klonen</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
+                    ☞ 
+                    <a href="toc.html" class="navref">Richtlinien</a> 
+                    ☞ 
+                    Anleitung: GitLab-Repository mit GitHub Desktop über HTTPS klonen</nav><main>
+         <div id="GIT-CLONING-HTTPS">
+                        <h1>Anleitung: GitLab-Repository mit GitHub Desktop über HTTPS klonen</h1>
+            
+                        <p>Diese Anleitung erklärt in wenigen Schritten, wie Sie in GitLab ein Personal Access Token erstellen und damit ein Repository in GitHub Desktop klonen.
+                           Ein Personal Access Token ist ein spezielles Passwort für Programme wie GitHub Desktop.</p>
+            <p>Die genauen Bezeichnungen können je nach GitLab-Version variieren. Diese Anleitung versucht, dem so weit wie möglich Rechnung zu tragen und verschiedene Benennungen anzugeben.</p>
+                        
+            <div id="GIT-CLONING-HTTPS-TOKENS">
+                           <h2>Personal Access Token in GitLab erstellen</h2>
+               <p>Um ein Personal Access Token zu erstellen, melden Sie sich zunächst mit Ihrem Benutzerkonto in GitLab an.</p>
+                  <p>Klicken Sie nun oben rechts auf Ihr Profilbild oder Ihre Initialen, um (je nach Version) zum Reiter Preferences oder Edit profile zu navigieren.
+                     Im links stehenden Menü gehen Sie nun zu Access.</p>
+               <p>Unter Access klicken Sie auf Personal access tokens.</p>
+                    <p>Nun können Sie ein neues Token anlegen.</p>
+               
+               <img class="illustration" src="../images/Git_personal-access-token_path.png" alt="Weg zum Reiter &#34;Personal access token&#34; in Git"><p class="bildunterschrift">Abb. 1: 
+                     Weg zum Reiter "Personal access token" in Git.
+                  </p>
+               
+               <p><span class="aside">Token anlegen</span>Klicken Sie hierfür auf Generate token und wählen Sie die Option Legacy token aus.
+                  Diese Auswahl ermöglicht den umfangreichen Zugriff auf die benötigten Git-Funktionen.</p>
+               <p>Nach der Auswahl besteht die Möglichkeit, Ihrem Token unter Token name einen Namen zuzuweisen. 
+                  Benennen Sie das Token verständlich, z.B. als "GitHub Desktop HTTPS Token", und geben Sie ihm unter Description eine knappe Beschreibung, anhand
+               derer Sie die Art des Tokens oder seine Verwendung für sich selbst knapp erläutern, z.B. "Token for accessing this GitLab via HTTPS when using GitHub Desktop" (Die Beschreibung ist optional, wegen der besseren Übersichtlichkeit und zur einfacheren Verwendung raten wir allerdings dazu, diese Möglichkeit zu nutzen).</p>
+               <p>Im nächsten Schritt werden Sie aufgefordert, unter Expiration date ein Ablaufdatum für das Token auszuwählen. Falls bereits ein Datum vorgeschlagen ist, können Sie dieses in der Regel übernehmen.
+                  Achtung! Das Token funktionirt nur bis zu diesem Datum! Danach muss ein neues Token erstellt werden.</p>
+               <p>Unter Select scopes setzen Sie nun bitte Häkchen an:
+                  <ul>
+                     <li>read_repository</li>
+                     <li>write_repository</li>
+                  </ul>
+                  So erhalten Sie die Berechtigungen, Repositorien herunterzuladen und zu aktualisieren (read_repository) bzw. eigene Änderungen hochzuladen (write_repository).
+                  Bitte setzen Sie keine weiteren Häkchen, es sei denn, Ihre Projektleitung oder technische Betreuung weist Sie ausdrücklich dazu an.
+               </p>
+               
+               <img class="illustration" src="../images/Git_personal-access-token_legacy-token.png" alt="Personal access token erstellen."><p class="bildunterschrift">Abb. 2: 
+                     Erstellen eines Personal access token mit Markierung der korrekten Berechtigungen.
+                  </p>
+               
+               <p>Klicken Sie nun auf Generate token, um das Token zu erzeugen.
+                  GitLab wird Ihnen nun das neue Token anzeigen.</p>
+               <p>Wichtig: Kopieren Sie das Token sofort!</p>
+               <p>Das Token wird Ihnen normalerweise nur einmal angezeigt. Wenn Sie die Seite verlassen, können Sie es später nicht mehr anzeigen lassen!
+               Speichern Sie das Token an einem sicheren Ort, zum Beispiel in einem Passwortmanager.</p>
+            </div>
+            <div id="GIT-CLONING-HTTPS-DESKTOP">
+               <h2>Repository in GitHub Desktop klonen</h2>
+               <p>
+                  Öffnen Sie in GitLab das gewünschte Projekt bzw. Repository.
+                  Suchen Sie darin nach der Schaltfläche Code oder Clone.
+                  Unter dieser Schaltfläche finden Sie die Möglichkeit, mit HTTPS zu klonen: Clone with HTTPS. Kopieren Sie die dort angegebene Adresse.
+                  Diese Adresse sieht ungefähr so aus:
+               </p>
+               <p>›https://bwgit.de/hd/ub/editions/EditionXY.git‹</p>
+               <p>
+                  Öffnen Sie GitHub Desktop. Gehen Sie im Menü zu File → Clone repository… und wählen Sie in diesem Fenster den Reiter URL aus.
+                  Fügen Sie in das Feld Repository URL die HTTPS-Adresse aus GitLab ein.
+                  Bei Local path wählen Sie aus, wo das Repository auf Ihrem Computer gespeichert werden soll.
+               </p>
+               <p>Dies kann beispielsweise so aussehen: Dokumente/GitLab-Projekte/EditionXY</p>
+               <p>Wichtig: Wählen Sie einen leeren oder neuen Ordner! Verwenden Sie nicht denselben Ordner, in dem bereits eine andere Kopie des Repositories liegt!</p>
+               <p>
+                  Klicken Sie nun auf Clone, so lädt GitHub Desktop das Repository herunter. 
+               </p>
+            </div>
+            <div id="GIT-CLONING-HTTPS-ACCESS">
+               <h2>Zugangsdaten eingeben</h2>
+               <p>Beim esten Zugriff fragt GitHub Desktop nach Benutzername und Passwort. Geben Sie dann Folgendes ein:
+               <ul>
+                  <li><span class="item_label">Username</span>: Ihr GitLab-Benutzername</li>
+                  <li><span class="item_label">Password</span>:Ihr Personal Access Token</li>
+               </ul>
+               </p>
+               <p>Wenn das Repository erfolgreich geklont wurde, sollte es in GitHub Desktop erscheinen. Zum Testen können Sie auf Fetch origin klicken.
+               Wenn keine Fehlermeldung erscheint, funktioniert die Verbindung.</p>
+               
+               <div id="GIT-CLONING-HTTPS-ACCESS-PROBLEMS">
+                  <h3>Häufige Probleme</h3>
+                  
+                  <p>Ein häufiges Problem ist, dass GitHub nicht nach dem Token fragt.
+                  Dies ist in der Regel darauf zurückzuführen, dass auf dem Computer noch alte Zugangsdaten gespeichert sind, die GitHub Desktop zu verwenden versucht.
+                  In diesem Fall hilft es, die gespeicherten Zugangsdaten für die GitLab-Adresse zu löschen.
+                  Auf Windows finden Sie die gespeicherten Zugangsdaten meist in der Anmeldeinformationsverwaltung.
+                     Auf macOS finden Sie die Daten meist in der Schlüsselbundverwaltung.
+                     Suchen Sie dort nach der Adresse Ihrer GitLab-Instanz und löschen Sie den entsprechenden Eintrag. Danach versuchen Sie das Klonen erneut.
+                  </p>
+                  <p><span class="aside">Meldung: Authentification failed</span>Unter Umständen erhalten Sie die Fehlermeldung Authentification failed.
+                     Diese Meldung bedeutet meistens, dass Benutzername oder Token nicht korrekt eingegeben wurden.
+                     Prüfen Sie folgende Punkte:
+                     <ul>
+                        <li>Wurde das Token vollständig kopiert?</li>
+                        <li>Wurde das Token in das Passwortfeld eingefügt?</li>
+                        <li>Wurden die Häkchen <span class="code">read_repository</span> und <span class="code">write_repository</span> gesetzt?</li>
+                        <li>Ist das Token noch gültig oder bereits abgelaufen?</li>
+                     </ul>
+                     Unter Umständen klappt die Authentifizierung auch erst beim zweiten Versuch.
+                  </p>
+                  <p><span class="aside">Meldung: Repository not found/Permission denied</span>Erhalten Sie die Fehlermeldung Repository not found oder
+                     Permission denied, so haben Sie möglicherweise keinen Zugriff auf das Projekt. Bitte wenden Sie sich in diesem Fall an die Projektverantwortliche oder an die Person, die das GitLab-Projekt verwaltet.
+                  </p>
+               </div>
+            </div>
+
+                        
+         </div>
+      </main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
+                        Letzte Aktualisierung: 29.12.2026
+                        ·
+                        <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
+                        ·
+                        <a href="https://www.ub.uni-heidelberg.de/de/impressum" target="_blank" class="navref">Impressum</a>
+                        ·
+                        <a href="https://www.uni-heidelberg.de/de/datenschutzerklaerung" target="_blank" class="navref">Datenschutz</a></p></footer><img src="../images/fx_cut.svg" id="deco" alt="decoration"><script src="../prism.js"></script><script src="../toc-generator.js"></script></body></html>

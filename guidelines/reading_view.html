@@ -1,0 +1,68 @@
+<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta charset="UTF-8"><title>heiEDITIONS Dokumentation | Leseansicht</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
+                    ☞ 
+                    <a href="toc.html" class="navref">Richtlinien</a> 
+                    ☞ 
+                    Leseansicht</nav><main>
+      <div id="VIS-READING">
+        <h1>Leseansicht</h1>
+        <p>Die Visualisierungsinfrastruktur von ›heiEDITIONS‹ setzt drei
+          grundsätzlich voneinander verschiedene Anzeigemodi ein: die sog.
+            ›Leseansicht‹, die sog. ›<a class="tocref" href="source_view.html">Quellenansicht</a>‹ und die sog. ›<a class="tocref" href="synoptic_view.html">synoptische Ansicht</a>‹.</p>
+        <div id="READING-VIEW-SHORT">
+          <h2>Kurzbeschreibung der Leseansicht</h2>
+          <p>Die Leseansicht wird im Wesentlichen aus der üblichen semantisch-logischen
+            TEI-Kodierung generiert, die in der Regel auch der Arbeitskodierung der Editionsprojekte
+            entspricht. Das oberste Containerelement für alle eigentlichen Inhalte ist
+            <span class="gi">&lt;text&gt;</span>. </p>
+        </div>
+        <div id="VISUALIZATION-TEIHEADER">
+          <h2>Visualisierung der Metadaten im <span class="gi">&lt;teiHeader&gt;</span></h2>
+          <p>In der Leseansicht von ›heiEDITIONS‹ werden die im
+              <span class="gi">&lt;teiHeader&gt;</span> verzeichneten Metadaten im Impressum-Reiter des
+              ›heiVIEWER‹ angezeigt. </p>
+          <p>Die in den nachfolgenden Abschnitten jeweils angegebenen XML-Pfade beziehen sich (wenn
+            nicht anders vermerkt) auf den <span class="gi">&lt;teiHeader&gt;</span> der TEI-Datei, deren <span class="gi">&lt;text&gt;</span>
+            gerade visualisiert wird. </p>
+
+          <div id="VISUALIZATION-TEIHEADER-BIBLIOGRAPHIC">
+            <h3>Visualisierung bibliographischer Metadaten</h3>
+            <h4>Block 1 (Titel, Angaben zur Veröffentlichung und zur Textentstehung)</h4><ul>
+              
+              <li>
+                <span class="code">fileDesc/titleStmt/title</span> (ggf. doppelt und an <span class="att">@ana</span> mit
+                  <span class="val">hc:MainTitle</span> und <span class="val">hc:Subtitle</span> markiert): Visualisierung als
+                Überschrift, zusätzlich Einblendung oben im Hauptfenster über dem Textinhalt;
+                zwischen Haupttitel und Untertitel (wenn vorhanden): <span class="code">[.⎵]</span>. Wenn
+                  <span class="att">@xml:lang</span> vorhanden, gefiltert nur für die gerade im Viewer aktive
+                Sprache. </li>
+              <li>
+                <span class="code">fileDesc/editionStmt/edition</span> (Angabe zur Auflage, Freitext) </li>
+              <li>
+                <span class="code">fileDesc/publicationStmt/pubPlace/placeName</span> (Veröffentlichungsort) +
+                  <span class="code">[:⎵]</span> + <span class="code">fileDesc/publicationStmt/publisher/orgName</span>
+                (Verlag oder Verleger) + <span class="code">[,⎵]</span> +
+                  <span class="code">fileDesc/publicationStmt/date[1]</span> (Veröffentlichungsdatum) </li>
+
+            </ul>
+
+            <h4>Beteiligte Personen (und Körperschaften</h4><ul>
+              
+              <li>
+                <span class="code">fileDesc/titleStmt/author</span>
+              </li>
+            </ul>
+
+          </div>
+
+
+
+        </div>
+      </div>
+    </main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
+                        Letzte Aktualisierung: 29.12.2026
+                        ·
+                        <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
+                        ·
+                        <a href="https://www.ub.uni-heidelberg.de/de/impressum" target="_blank" class="navref">Impressum</a>
+                        ·
+                        <a href="https://www.uni-heidelberg.de/de/datenschutzerklaerung" target="_blank" class="navref">Datenschutz</a></p></footer><img src="../images/fx_cut.svg" id="deco" alt="decoration"><script src="../prism.js"></script><script src="../toc-generator.js"></script></body></html>

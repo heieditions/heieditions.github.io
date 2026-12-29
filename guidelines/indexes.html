@@ -1,4 +1,4 @@
-<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>heiEDITIONS Dokumentation | Register</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
+<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta charset="UTF-8"><title>heiEDITIONS Dokumentation | Register</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
                     ☞ 
                     <a href="toc.html" class="navref">Richtlinien</a> 
                     ☞ 
@@ -480,6 +480,18 @@
                      
                   </div>
                   
+                  
+                  <div id="INDEXES-LISTS-GENERAL-TYPES">
+                     <h4>Typangaben</h4>
+                     <p>
+                        Verschiedene Registereinträge können innerhalb eines Registers auch ohne <span class="gi">&lt;idno&gt;</span> genauer kategorisiert werden. Dies geschieht, indem am jeweiligen Element (z.B. <span class="gi">&lt;place&gt;</span>) das Attribut <span class="att">@ana</span> ergänzt wird.
+                        Es besteht so die Möglichkeit, beispielsweise Ortsangaben im Register nach Ländern, Städten usw. zu unterscheiden. heiEDITIONS empfiehlt dazu die Nutzung von bereits vorhandenen Ontologien wie der <span class="outlinkprefix">↪ </span><a class="outlink" href="https://www.dbpedia.org/" target="_blank">DBpedia</a>.
+                        Mithilfe dieser Typangaben können auch gegenwärtige und historische Ortsbezeichnungen von einander unterschieden oder andere Details im Register angegeben werden.
+                                       
+                     </p>
+                  </div>
+                  
+                  
                   <div id="INDEXES-LISTS-GENERAL-NAMES">
                      
                      <h4>Namen und Bezeichnungen</h4>
@@ -621,8 +633,24 @@
                      
                      <h4>Literaturangaben</h4>
                      
-                     <p>TODO</p>
+                     <p>Registerinhalte können Literaturangaben enthalten.
+                     Diese werden mit <span class="gi">&lt;listBibl&gt;</span> und seinem Kindelement <span class="gi">&lt;bibl&gt;</span> angegeben.</p>
+                     <p>Die eigentliche Literaturangabe steht dabei im <span class="gi">&lt;bibl&gt;</span>.
+                     Innerhalb des Strings, welcher die Literaturangabe selbst darstellt, kann mittels eines <span class="gi">&lt;ref&gt;</span>-Elements auch ein Internetlink oder eine DOI angegeben werden:</p>
                      
+                     <div class="egxml" data-example-id="biblref_full"><pre class="language-xml"><code>
+               &lt;listBibl&gt;
+                  &lt;bibl ana="hc:FullBibliographicReference"&gt;Fuchs, Walther: Max Eichenberger, in: Zwitscher-Maschine, 2016, H. 2, pp. 99–103 &lt;ref ana="hc:URLReference" target="http://www.doi.org/10.5281/zenodo.4091027"&gt;http://www.doi.org/10.5281/zenodo.4091027&lt;/ref&gt;&lt;/bibl&gt;
+               &lt;/listBibl&gt;
+            </code></pre></div>  
+                     
+                     <p>Neben dieser vollständigen Form kann die Literaturangabe im Register auch abgekürzt auftreten:</p>
+                     
+                     <div class="egxml" data-example-id="biblref_short"><pre class="language-xml"><code>
+               &lt;listBibl&gt;
+                  &lt;bibl ana="hc:ShortBibliographicReference"&gt;cf. Deutsches Bühnenjahrbuch, 40. Jg., 1929, p. 339&lt;/bibl&gt;
+               &lt;/listBibl&gt;
+            </code></pre></div>  
                   </div>
                   
                   <div id="INDEXES-LISTS-GENERAL-LINKS">
@@ -632,7 +660,9 @@
                      
                      <p>
                      Im Register können URIs, URLs und Querverweise mittels <span class="gi">&lt;listRef&gt;</span> angegeben werden, welches als Kindelement in jedem Registereintrag genau einmal erlaubt ist.
-                        Als Kindelemente von <span class="gi">&lt;listRef&gt;</span> können <span class="gi">&lt;ref&gt;</span> und <span class="gi">&lt;ptr&gt;</span> gesetzt werden (vgl. hierzu analog: <a class="inlink" href="teiheader.xml#TEIHEADER-FILEDESC-PUBLICATIONSTMT-LISTREF">Internetlinks</a>). 
+                        Als Kindelemente von <span class="gi">&lt;listRef&gt;</span> können <span class="gi">&lt;ref&gt;</span> und <span class="gi">&lt;ptr&gt;</span> gesetzt werden (vgl. hierzu analog: <a class="inlink" href="teiheader.xml#TEIHEADER-FILEDESC-PUBLICATIONSTMT-LISTREF">Internetlinks</a>). Beide Elemente stellen Verweise dar, deren Ziel als Attributwert am Attribut <span class="att">@target</span> angegeben wird.
+                        Der Unterschied zwischen den beiden Optionen besteht darin, dass <span class="gi">&lt;ref&gt;</span> einen textuellen Inhalt zulässt, während <span class="gi">&lt;ptr&gt;</span> lediglich einen reinen Verweis darstellt.
+                        Für eine reine Anzeige von URLs, beispielsweise als Liste, ist die Nutzung von <span class="gi">&lt;ptr&gt;</span> ausreichend. Ist eine textliche Hinzufügung notwendig, bietet sich <span class="gi">&lt;ref&gt;</span> an.
                      </p>
                      <p>
                         heiEDITIONS bietet zudem an, dass die Art des Verweises spezifiziert werden kann. Diese können mit dem Attribut <span class="att">@ana</span> angegeben werden.
@@ -660,7 +690,19 @@
                      
                      <h4>Abbildungen</h4>
                      
-                     <p>TODO</p>
+                     <p>
+                        Es ist möglich, Abbildungen ins Register aufzunehmen. Zulässig ist dies nach folgendem Muster:
+                     
+                        <ul>
+                           <li><span class="gi">&lt;figure&gt;</span></li>
+                           <li><span class="gi">&lt;head&gt;</span></li>
+                           <li><span class="gi">&lt;figDesc&gt;</span></li>
+                           <li><span class="gi">&lt;graphic&gt;</span>, gemeinsam mit dem Attribut <span class="att">@url</span></li>
+                        </ul>
+                        Die URL an <span class="gi">&lt;graphic&gt;</span> kann beliebig sein, wenn sie nur eine Bilddatei zurückgibt.
+                           Bei der Angabe von IIIF-URLs ist zu beachten, dass nicht die URL des IIIF-Manifests angegeben wird, sondern eine IIIF-URL, die direkt eine Bilddatei ausliefert.
+                           Bei Verweisen auf heidICON-Bilder ist ein Deep-Link zu verwenden.
+                     </p>
                      
                   </div>
                   
@@ -1036,7 +1078,7 @@
                         <span class="gi">&lt;label&gt;</span> ist zu verwenden, wenn die Benennung des Ereignisses nicht den Charakter eines Eigennamens hat; andernfalls 
                         sollte <span class="gi">&lt;name&gt;</span> genutzt werden. Die Verwendung von <span class="gi">&lt;label&gt;</span> und <span class="gi">&lt;name&gt;</span> gleichzeitig ist nicht erlaubt.
                      </div></div></main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
-                        Letzte Aktualisierung: 31.07.2026
+                        Letzte Aktualisierung: 29.12.2026
                         ·
                         <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
                         ·

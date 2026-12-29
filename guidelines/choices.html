@@ -1,4 +1,4 @@
-<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>heiEDITIONS Dokumentation | Alternativkonstrukte</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
+<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta charset="UTF-8"><title>heiEDITIONS Dokumentation | Alternativkonstrukte</title><script src="https://www.ub.uni-heidelberg.de/cdn/jquery/3.7.1/jquery.min.js"></script><link href="https://www.ub.uni-heidelberg.de/cdn/bootstrap/4.6.1-own-scope/css/bootstrap.min.css" rel="stylesheet"><script src="https://www.ub.uni-heidelberg.de/cdn/popper/latest/popper.min.js"></script><script src="https://www.ub.uni-heidelberg.de/cdn/bootstrap/4.6.1-own-scope/js/bootstrap.min.js"></script><link href="https://www.ub.uni-heidelberg.de/cdn/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" type="text/css"><link rel="stylesheet" href="https://digi.ub.uni-heidelberg.de/diglit_pub/css/tei.min.css" type="text/css"><script type="text/javascript" src="../visualize_examples.js"></script><script src="https://www.ub.uni-heidelberg.de/cdn/handlebars/latest/handlebars.min.js"></script><script src="https://digi.ub.uni-heidelberg.de/diglit_pub/bundle.min.js"></script><script>DigiLayout.init('ger')</script><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
                     ☞ 
                     <a href="toc.html" class="navref">Richtlinien</a> 
                     ☞ 
@@ -24,12 +24,73 @@
                 <p>
                 </p> 
             </div>
+             
+             <div id="CHOICES-NORMALIZATION">
+                 
+                 <h2>Normalisierungen</h2>
+                 <p>
+                 Die Anpassung von historischen oder auch persönlichen Schreibweisen an eine standardisierte oder moderne Norm wird als Normalisierung bezeichnet und stellt, besonders in der Arbeit mit mittelalterlichen Handschriften, ein zentrales Werkzeug zum Erschließen von Texten dar.
+                 Die Normalisierung von Texten sollte nicht mit der Korrektur von Fehlern durch die Herausgeberschaft (siehe: ) oder Auflösung von Abkürzungen (s. oben) verwechselt werden. Im Gegenteil, es handelt sich bei Normalisierung um die explizite Kenntlichmachung von ungewohnten Schreibweisen eben nicht als Fehler, sondern als historische oder indivuelle Eigenheiten.
+                 Normalisierungen können explizit ausgezeichnet oder auch stillschweigend (also ohne Dokumentation) vorgenommen werden. In beiden Fällen sollte der Umgang in den Transkriptionsrichtlinien des jeweiligen Projekts festgehalten und erläutert werden.
+                 Grundsätzlich empfiehlt und unterstützt heiEDITIONS das umfängliche Auszeichnen von Normalisierungen. Stillschweigende Normalisierungen können zwar den Arbeitsaufwand für das Projekt minimieren, schränken aber auch die Nachnutzungsmöglichkeiten der Edition deutlich ein und können so am Ende sogar zu einem Mehraufwand führen.
+                 </p>
+                
+                <p>
+                 Grundsätzlich wird in heiEDITIONS die Normalisierung als ein Alternativkonstrukt verstanden und entsprechend mit <span class="gi">&lt;choice&gt;</span> markiert.
+                    Innerhalb vom <span class="gi">&lt;choice&gt;</span>-Element werden die Originaltranskription (<span class="gi">&lt;orig&gt;</span>) und die Normalisierung (<span class="gi">&lt;reg&gt;</span>) angegeben.
+                    Entsprechend sieht eine vollständige Codierung folgendermaßen aus:
+                 </p>
+                 
+                 
+                     <div class="bootstrap-scope egxml" data-example-id="choice_reg_orig_simple" data-visualization-type="ed_norm"><pre class="language-xml"><code>
+               &lt;choice&gt;&lt;reg&gt;u&lt;/reg&gt;&lt;orig&gt;v&lt;/orig&gt;&lt;/choice&gt;nd</code></pre></div>
+                 
+                 
+                 <p>
+                     Diese Form der Erfassung lässt einen mehrschichtigen Umgang in der Webpräsentation zu, wenn dies gewünscht ist. Nutzer können in der Ansicht zwischen der Originalschreibweise, der markierten Normalisierung, oder der reinen Normalisierung wählen.
+                 </p>
+                 
+             </div>
+             <div id="CHOICES-TIERED_NORMALIZATION">
+                 <p><span class="aside">Starke und schwache Normalisierungen</span>Von starken und schwachen Normalisierungen wird bei heiEDITIONS gesprochen, wenn ein Projekt mehrere Normalisierungsebenen wünscht. Dies ist bei heiEDITIONS der Fall, wenn auf einer Ebene eine "gewöhnliche" Normalisierung im Rahmen der historischen Schreibweisen stattfinden soll, auf einer anderen Ebene aber eine künstliche Standardisierung wiedergegeben werden soll (bei heiEDITIONS bislang: Normalmittelhochdeutsch ).</p>
+                 <p>
+                     Der Einfachheit halber werden diese beiden Schichten im Folgenden als "Normalisierung 1" (sog. "schwache" Normalisierung) und "Normalisierung 2" (sog. "starke" Normalisierung) bezeichnet. Normalisierungsebenen 1 und 2 werden in diesem Format nicht unabhängig von einander, sondern additiv verstanden. Sie stellen also übereinander gelegte Schichten oberhalb der direkten Transkription dar. Daraus ergeben sich verschiedene Kombinationsmöglichkeiten:
+                     <ul>
+                         <li>1. Normalisierung 1 angegeben, Normalisierung 2 angegeben.</li>
+                         <li>2. Normalisierung 1 angegeben, Normalisierung 2 nicht angegeben.</li>
+                         <li>3. Normalisierung 1 nicht angegeben, Normalisierung 2 angegeben.</li>
+                     </ul>
+                     Um der Verbundenheit dieser beiden Ebenen Rechnung zu tragen, ist keine Schachtelung von <span class="gi">&lt;choice&gt;</span>-Elementen in der Normalisierung vorgesehen. Normalisierung 1 wird innerhalb des <span class="gi">&lt;choice&gt;</span>-Elements mit <span class="gi">&lt;reg&gt;</span> angegeben und folgt damit dem bekannten Muster für Normalisierungen.
+                     Normalisierung 2 wird innerhalb des selben <span class="gi">&lt;choice&gt;</span>-Elements ein eigenes <span class="gi">&lt;reg&gt;</span>-Element zugewiesen. Dieses Element wird wiederum um das Attribut <span class="att">@ana</span> mit dem Attributwert <span class="val">hc:StandardMHGRegularization</span> ergänzt und so als die "starke" Normalisierung markiert.
+                     Eine Konsequenz der "Übereinanderlegung" der beiden Ebenen: Wenn sich die "starke" Normalisierung 2 an der selben Textstelle über mehr Zeichen erstreckt als die "schwache" Normalisierung 1 werden im <span class="gi">&lt;reg&gt;</span> der "schwachen" Normalisierung ggf. Zeichen der Transkriptionsschicht unverändert (und redundant) wiederholt, damit die Ausdehnung der beiden Normalisierungsschichten gleich ist und mit einem einzigen <span class="gi">&lt;choice&gt;</span> ausgedrückt werden kann.
+                 </p>
+                     <p>
+                     Diese Dreiteilung lässt, je nach Bearbeitung, verschiedene Visualisierungen zu.
+                     Wenn in der Benutzung Normalisierung 1 ("schwache" Normalisierung) zur Anzeige ausgewählt wird, würde gemäß der in der Codierung angegebenen Form der Normalisierung:
+                    <ul>
+                        <li>Normalisierung 1 wird angezeigt</li>
+                        <li>Normalisierung 1 wird angezeigt</li>
+                        <li>Grundschicht wird angezeigt (also der Inhalt von <span class="gi">&lt;orig&gt;</span>)</li>
+                    </ul>
+                         
+                         Wenn hingegen Normalisierung 2 ("starke" Normalisierung) zur Anzeige ausgewählt wird, würde gemäß der in der Codierung angegebenen Form der Normalisierung:                         
+                         <ul>
+                          <li>Normalisierung 2 wird angezeigt.</li>
+                          <li>Normalisierung 1 wird angezeigt.</li>
+                          <li>Normalisierung 2 wird angezeigt.</li>
+                         </ul>
+                 </p>
+                 <p><span class="aside">Beispiel: Zwei Normalisierungsebenen</span>
+                     <div class="bootstrap-scope egxml" data-example-id="choice_two_tiers" data-visualization-type="ed_norm"><pre class="language-xml"><code>
+               &lt;w xml:id="w_71_6_3"&gt;n&lt;choice&gt;&lt;orig&gt;ui&lt;/orig&gt;&lt;reg&gt;ü&lt;/reg&gt;&lt;reg ana="hc:StandardMHGRegularization"&gt;ih&lt;/reg&gt;&lt;/choice&gt;t&lt;/w&gt;
+            </code></pre></div>
+                 </p>
 
-
+             </div>
          
          </div>
       </main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
-                        Letzte Aktualisierung: 31.07.2026
+                        Letzte Aktualisierung: 29.12.2026
                         ·
                         <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
                         ·

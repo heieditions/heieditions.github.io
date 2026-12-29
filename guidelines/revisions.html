@@ -1,23 +1,39 @@
-<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><title>heiEDITIONS Dokumentation | Textrevisionen</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
+<!DOCTYPE HTML><html xmlns:hei="https://digi.ub.uni-heidelberg.de/schema/tei/heiEDITIONS" xmlns:tei="http://www.tei-c.org/ns/1.0"><head><meta charset="UTF-8"><title>heiEDITIONS Dokumentation | Textrevisionen</title><script defer src="../staticSearch/ssHighlight.js"></script><link rel="shortcut icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="icon" href="https://www.ub.uni-heidelberg.de/favicon.ico"><link rel="stylesheet" href="../docu.css"><link rel="stylesheet" href="../prism.css"></head><body><header><a href="https://www.ub.uni-heidelberg.de/publikationsdienste/digitale_editionen.html" target="_blank"><img src="../images/heiEDITIONS_Logo_Doku.svg" alt="Logo heiEDITIONS" id="logo_heieditions"></a></header><nav><a href="../index.html" class="navref">Dokumentation</a> 
                     ☞ 
                     <a href="toc.html" class="navref">Richtlinien</a> 
                     ☞ 
-                    Textrevisionen</nav><main>
+                    Textrevisionen Zeitgenössische Umstellungen</nav><main>
          <div id="REVISIONS">
             
             <h1>Textrevisionen</h1>
-            
+
+         </div>
+         
+        
+
+         
+         <div id="REVISIONS-TRANSPOSITIONS">
+            <h1>Zeitgenössische Umstellungen</h1>
+            <p>
+               Neben den editorischen Umstellungen, die Aufgabe der Herausgeber:innen sind und häufig nur durch tiefgehende Auseinandersetzung mit dem Material erkannt und markiert werden können, bietet heiEDITIONS selbstverständlich auch die Umsetzung von zeitgenössischen Umstellungen an.
+               Diese Umstellungen sind bereits im vorhandenen Quellenmaterial zu erkennen, entweder vom Schreiber selbst oder einem zeitgenössischen Korrektor vorgenommen, und zeigen in der Regel einen zeitgenössischen Fehler an.
+               <span class="aside">Wortumstellungen in der Quelle</span>Im Beispielbild ist eine Wortumstellung zu erkennen, die zeitgenössisch markiert wurde und so auch in der Leseansicht der Edition wiedergegeben werden soll. 
+               Die Wörter müssen in diesem Beispiel nur direkt vertauscht werden.</p>
+            <p>
+               <span class="aside">Umstellung mit listTranspose/transpose</span>Bevor die einzelnen Wörter umgestellt werden können, müssen sie, um die Reihenfolge korrekt angeben zu können, eindeutig tokenisiert werden (siehe hierzu: <a class="inlink" href="tokenization.html#TOKENS">Tokenisierung</a>). Nur durch die eindeutige und einmalige Benennung im Dokument kann sichergestellt werden, dass die Umstellung in der Edition korrekt dargestellt wird.
+               Nach der Vergabe der Tokens ist es möglich, die zeitgenössisch korrigierte Reihenfolge anzugeben. Hierzu verwendet heiEDITIONS das Element <span class="gi">&lt;listTranspose&gt;</span>, welches ans Ende des jeweiligen Abschnitts (Verses, Sinnabschnitts...) gestellt wird und die Umstellung dokumentiert. Sein Kindelement <span class="gi">&lt;transpose&gt;</span> enthält eine Reihe von <span class="gi">&lt;ptr&gt;</span>-Elementen, welche die umzustellenden Wörter in der korrigierten Reihenfolge (heißt: Reihenfolge nach der Umstellung) auflistet und auf diese verweist.
+               Um diesen Verweis mit dem nicht vertauschten Ursprungszustand zu verknüpfen, wird am <span class="gi">&lt;ptr&gt;</span>-Element das <span class="att">@target</span>-Attribut. Dieses erhält als Wert die Tokens der umzustellenden Wörter in der korrigierten Reihenfolge.
+               Durch diese Verknüpfung ist es möglich, den Befund in der Quellenansicht ebenso abzubilden wie die korrigierte Umstellung in der Leseansicht.
+               
+            </p>
             
             <img class="smaller_graphic" src="../images/baltimore_walters_art_museum_W102_33v_insertion.jpg" alt="Texteinfügung, die von einer Person mit einem Seil an die richtige Stelle gezogen wird (Baltimore, The Walters Art Museum, W.102, fol. 33v, Ausschnitt, CC0 1.0 Universal)."><p class="bildunterschrift">Abb. 1: Texteinfügung, die von einer Person mit einem Seil an die richtige Stelle gezogen wird (<span class="outlinkprefix">↪ </span><a class="outlink" href="https://manuscripts.thewalters.org/viewer.php?id=W.102#page/70/mode/1up" target="_blank">Baltimore, The Walters Art Museum, W.102, fol. 33v, Ausschnitt, CC0 1.0 Universal</a>).</p>
             
             <p><em>Seiteninhalt in Bearbeitung.</em></p>
             
          </div>
-         
-         
-         
       </main><footer><img src="../images/logo-zeile_uni-ub.svg" alt="Logo Universitätsbibliothek Heidelberg und Ruprecht-Karls-Universität Heidelberg" id="logoverbund"><p id="impressum">
-                        Letzte Aktualisierung: 31.07.2026
+                        Letzte Aktualisierung: 29.12.2026
                         ·
                         <a href="https://heieditions.github.io/search" target="_blank" class="navref">Suche</a>
                         ·
