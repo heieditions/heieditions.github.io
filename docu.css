@@ -561,3 +561,12 @@ aside,
 .wip-banner__icon {
   font-size: 1rem;
 }
+
+/* make links on first toc level appear like h3 */
+#TOC > ul > li > a.tocref {
+  display: block;
+  margin: 1em 0;                     
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.17em;                   
+  font-weight: bold;
+}
